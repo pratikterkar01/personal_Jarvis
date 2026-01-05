@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+pydantic
+wikipedia
+ujson
+urllib3
+numpy
+pandas
+bs4
+datetime
