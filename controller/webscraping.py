@@ -6,5 +6,5 @@ router = APIRouter()
 @router.get("/hello")
 def hello_world_imdb():
     test = IMDB()
-    message = test.imdbInitiate("ttps://www.imdb.com/chart/top/")
+    message = test.imdbInitiate("https://www.imdb.com/chart/top/")
     return {"message": message}
